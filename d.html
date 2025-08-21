@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <title>숫자 맞추기 게임 🎯</title>
+  <title>오 헬로! 숫자 맞춰보자잉? 🎯</title>
   <style>
     body { font-family: sans-serif; text-align: center; padding: 50px; }
     input { padding: 10px; font-size: 16px; }
@@ -13,7 +13,7 @@
 <body>
 
   <h1>🎯 숫자 맞추기 게임</h1>
-  <p>1부터 100 사이의 숫자를 맞춰보세요!</p>
+  <p>1부터 100 사이의 숫자를 맞추세요!!!!!!</p>
 
   <input type="number" id="guessInput" placeholder="숫자 입력">
   <button onclick="checkGuess()">확인</button>
@@ -30,16 +30,16 @@
       tries++;
 
       if (isNaN(guess)) {
-        resultDiv.textContent = '❌ 숫자를 입력해주세요!';
+        resultDiv.textContent = '❌ 숫자를 입력하세요ㅎㅎ';
         return;
       }
 
       if (guess === answer) {
-        resultDiv.textContent = `🎉 정답! ${tries}번 만에 맞췄어요!`;
+        resultDiv.textContent = `🎉 오 축하! ${tries}번 만에 맞춤!!!`;
       } else if (guess < answer) {
-        resultDiv.textContent = '🔼 더 큰 숫자!';
+        resultDiv.textContent = '뻑유요 🔼 더 커요.';
       } else {
-        resultDiv.textContent = '🔽 더 작은 숫자!';
+        resultDiv.textContent = '뻑유요 🔽 더 작아요.';
       }
     }
   </script>
